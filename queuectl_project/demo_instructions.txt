@@ -1,0 +1,7 @@
+Record a short demo showing:
+1. Enqueueing a successful job and a failing job.
+2. Starting workers and showing jobs being processed.
+3. Showing DLQ entries after retries exhausted.
+4. Retrying a DLQ job via `dlq retry <id>`.
+
+You can use terminal recording tools or a phone camera. Upload and link in README if required.
